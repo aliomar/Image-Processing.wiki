@@ -1,3 +1,3 @@
 Welcome to the Image-Processing wiki!
 
-#Point Operations and Contrast Adjustment
+# Point Operations and Contrast Adjustment
